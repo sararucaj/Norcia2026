@@ -1,0 +1,8 @@
+Data,Luogo,Magnitudo,Profondità (km)
+2026-12-15,Perugia (Italia),4.2,10
+2026-11-28,L'Aquila (Italia),3.8,12
+2026-10-05,Messina (Italia),5.1,8
+2026-09-14,Amatrice (Italia),4.5,11
+2026-08-22,Catania (Italia),4.9,15
+2026-07-30,Ancona (Italia),3.6,9
+2026-06-18,Campobasso (Italia),4.0,13
